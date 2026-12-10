@@ -1,0 +1,16 @@
+/* Reemplaza la plantilla por defecto de Vite (copia en index.original.css).
+   Esa plantilla fijaba #root en 1126px, centraba el texto y cambiaba el
+   tamaño base y los h1/h2/p, lo que deformaba las paginas de la tienda. */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 82px;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
